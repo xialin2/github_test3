@@ -1,1 +1,7 @@
-# github_test3
+GitHub Pages Exercise 
+=========== 
+ 
+Involves 
+ * git 
+ * GitHub 
+ * SSH 
